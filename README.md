@@ -10,9 +10,9 @@
 
 Browse public APIs with direct links to docs, Test Lab, and API Deposu detail pages.
 
-[![Catalog APIs](https://img.shields.io/badge/catalog-466%20APIs-0a7ea4)](https://apideposu.com/en/catalog)
+[![Catalog APIs](https://img.shields.io/badge/catalog-470%20APIs-0a7ea4)](https://apideposu.com/en/catalog)
 [![APIs for Türkiye](https://img.shields.io/badge/Turkiye-117%20APIs-dc2626)](./docs/turkey-focused-apis.md)
-[![Playground Links](https://img.shields.io/badge/playground-446%20links-1f8f5f)](https://apideposu.com/en/playground)
+[![Playground Links](https://img.shields.io/badge/playground-450%20links-1f8f5f)](https://apideposu.com/en/playground)
 [![Support](https://img.shields.io/badge/donate-buy%20me%20a%20coffee-ffdd00)](https://buymeacoffee.com/apideposu)
 [![Issues](https://img.shields.io/badge/issues-feedback-d97706)](https://github.com/MertMURAT/public-api-deposu/issues)
 
@@ -33,16 +33,16 @@ APIs marked with <img src="./assets/tr-flag-icon.svg" width="18" alt="" /> belon
 - [Sports (15)](#sports)
 - [Gaming (12)](#gaming)
 - [Entertainment (31)](#entertainment)
-- [Finance (66)](#finance)
+- [Finance (67)](#finance)
 - [Logistics (6)](#logistics)
 - [Ecommerce (8)](#ecommerce)
 - [Communication (16)](#communication)
 - [Maps (14)](#maps)
 - [Identity (4)](#identity)
-- [Business (23)](#business)
-- [AI (14)](#ai)
+- [Business (24)](#business)
+- [AI (15)](#ai)
 - [Monitoring (1)](#monitoring)
-- [Infrastructure (3)](#infrastructure)
+- [Infrastructure (4)](#infrastructure)
 - [Developer Tools (29)](#developer-tools)
 
 ## Public Data
@@ -405,6 +405,7 @@ APIs marked with <img src="./assets/tr-flag-icon.svg" width="18" alt="" /> belon
 | <img src="./assets/tr-flag-icon.svg" width="16" alt="" /> **Papara Merchant API**<br><sub>[Docs](https://merchant-api.papara.com/) &middot; [Test](https://apideposu.com/en/playground?api=papara-merchant) &middot; [Detail](https://apideposu.com/en/catalog/papara-merchant)</sub> | Enables payments and transfers through the Papara wallet ecosystem. | API Key | Sandbox | &#10003; |
 | **Paribu API**<br><sub>[Docs](https://docs.paribu.com/) &middot; [Test](https://apideposu.com/en/playground?api=paribu-api) &middot; [Detail](https://apideposu.com/en/catalog/paribu-api)</sub> | Paribu API exposes ticker and order book data from a Turkish crypto exchange, quoted in Turkish lira, throu... | No | Free | &#10003; |
 | <img src="./assets/tr-flag-icon.svg" width="16" alt="" /> **PayTR**<br><sub>[Docs](https://dev.paytr.com/en) &middot; [Test](https://apideposu.com/en/playground?api=paytr) &middot; [Detail](https://apideposu.com/en/catalog/paytr)</sub> | Quick-to-integrate virtual POS with a sandbox environment. | HMAC-SHA256 | Sandbox | &#10003; |
+| **Plaxswap Swap and Payment API**<br><sub>[Docs](https://plaxswap.com/developers) &middot; [Test](https://apideposu.com/en/playground?api=plaxswap-swap-and-payment-api) &middot; [Detail](https://apideposu.com/en/catalog/plaxswap-swap-and-payment-api)</sub> | Plaxswap provides APIs for cryptocurrency swaps and merchant crypto payments. Some public coin and service... | Public reads; API key for partner requests | Limited | &#10003; |
 | **Portfolio Optimizer**<br><sub>[Docs](https://portfoliooptimizer.io/) &middot; [Test](https://apideposu.com/en/playground?api=portfolio-optimizer) &middot; [Detail](https://apideposu.com/en/catalog/portfolio-optimizer)</sub> | Portfolio Optimizer exposes no-auth financial optimization endpoints that return portfolio weights. | No | Free | &#10003; |
 | **Razorpay IFSC**<br><sub>[Docs](https://ifsc.razorpay.com/) &middot; [Test](https://apideposu.com/en/playground?api=razorpay-ifsc) &middot; [Detail](https://apideposu.com/en/catalog/razorpay-ifsc)</sub> | Razorpay IFSC provides bank and branch metadata for Indian bank branches using IFSC codes. | No | Free | &#10003; |
 | **SEC EDGAR Data**<br><sub>[Docs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) &middot; [Test](https://apideposu.com/en/playground?api=sec-edgar-data) &middot; [Detail](https://apideposu.com/en/catalog/sec-edgar-data)</sub> | SEC EDGAR Data exposes official SEC EDGAR APIs for U.S. public company filings and company metadata. | No | Free | &#10003; |
@@ -498,6 +499,7 @@ APIs marked with <img src="./assets/tr-flag-icon.svg" width="18" alt="" /> belon
 | **AITraining.jobs open data**<br><sub>[Docs](https://aitraining.jobs/openapi.json) &middot; [Test](https://apideposu.com/en/playground?api=aitraining-jobs-open-data) &middot; [Detail](https://apideposu.com/en/catalog/aitraining-jobs-open-data)</sub> | Free, read-only data on AI training jobs: open roles by kind of work and platform, and advertised hourly pa... | Public (no key) | Free | &#10003; |
 | <img src="./assets/tr-flag-icon.svg" width="16" alt="" /> **Barkod Oku API**<br><sub>[Docs](https://www.barkodoku.com/BarkodAPI) &middot; [Test](https://apideposu.com/en/playground?api=barkod-oku) &middot; [Detail](https://apideposu.com/en/catalog/barkod-oku)</sub> | API page for barcode lookups provided by Barkodoku.com. | API Key | Free | &#10003; |
 | <img src="./assets/tr-flag-icon.svg" width="16" alt="" /> **Barkod Projesi API**<br><sub>[Docs](https://barcode-project.com/tr/barcode-api) &middot; [Test](https://apideposu.com/en/playground?api=barkod-projesi-api) &middot; [Detail](https://apideposu.com/en/catalog/barkod-projesi-api)</sub> | Provides Barkod Projesi endpoints for barcode lookup and analysis. | User Key + API Key | Limited | &#10003; |
+| **BatchData**<br><sub>[Docs](https://developer.batchdata.com) &middot; [Test](https://apideposu.com/en/playground?api=batchdata) &middot; [Detail](https://apideposu.com/en/catalog/batchdata)</sub> | BatchData is an API-first U.S. real estate data platform: property search, skip tracing, AVM, address verif... | API Key | Paid | &#10003; |
 | **Cloudflare Trace**<br><sub>[Docs](https://www.cloudflare.com/cdn-cgi/trace) &middot; [Test](https://apideposu.com/en/playground?api=cloudflare-trace) &middot; [Detail](https://apideposu.com/en/catalog/cloudflare-trace)</sub> | Cloudflare Trace returns lightweight network diagnostics for the current request. | No | Free | &#10003; |
 | **Countly API**<br><sub>[Docs](https://api.count.ly/reference/api-key) &middot; [Test](https://apideposu.com/en/playground?api=countly) &middot; [Detail](https://apideposu.com/en/catalog/countly)</sub> | Official API documentation for the Countly product analytics platform. | API Key | Unknown | &#10003; |
 | <img src="./assets/tr-flag-icon.svg" width="16" alt="" /> **Dia API**<br><sub>[Docs](https://doc.dia.com.tr/doku.php?id=gelistirici:wsapi:anasayfa) &middot; [Test](https://apideposu.com/en/playground?api=dia) &middot; [Detail](https://apideposu.com/en/catalog/dia)</sub> | Developer API documentation for the Dia ERP platform. | OAuth 2.0 | Unknown | &#10003; |
@@ -537,6 +539,7 @@ APIs marked with <img src="./assets/tr-flag-icon.svg" width="18" alt="" /> belon
 | <img src="./assets/tr-flag-icon.svg" width="16" alt="" /> **Kantesti Blood Test Analysis API**<br><sub>[Docs](https://www.kantesti.net/docs/en/endpoints/) &middot; [Test](https://apideposu.com/en/playground?api=kantesti-blood-test-analysis-api) &middot; [Detail](https://apideposu.com/en/catalog/kantesti-blood-test-analysis-api)</sub> | Kantesti Blood Test Analysis API is a powerful RESTful API offering AI-powered blood test analysis services... | Username + Password (request body/form-data) | Paid | &#10003; |
 | **MangaTranslate API**<br><sub>[Docs](https://www.mangatranslate.com/api-examples/) &middot; [Test](https://apideposu.com/en/playground?api=mangatranslate-api) &middot; [Detail](https://apideposu.com/en/catalog/mangatranslate-api)</sub> | MangaTranslate provides manga translation for individuals, studios, and developers. The platform supports l... | API Key | Unknown | &#10003; |
 | **thirds.ai**<br><sub>[Docs](https://thirds.ai/docs/api-reference) &middot; [Test](https://apideposu.com/en/playground?api=thirds-ai) &middot; [Detail](https://apideposu.com/en/catalog/thirds-ai)</sub> | Create branded PDFs and images from a saved design or from HTML through the API. 1 credit makes 1 file. You... | API Key | Limited | &#10003; |
+| **VezAPI**<br><sub>[Docs](https://vezapi.com/docs/) &middot; [Test](https://apideposu.com/en/playground?api=vezapi) &middot; [Detail](https://apideposu.com/en/catalog/vezapi)</sub> | VezAPI provides developer APIs for image, video and audio AI workflows. Integrate supported model operation... | API Key | Paid | &#10003; |
 
 ## Monitoring
 
@@ -551,6 +554,7 @@ APIs marked with <img src="./assets/tr-flag-icon.svg" width="18" alt="" /> belon
 | **Blockscout API**<br><sub>[Docs](https://docs.blockscout.com/devs/apis/rest) &middot; [Test](https://apideposu.com/en/playground?api=blockscout-api) &middot; [Detail](https://apideposu.com/en/catalog/blockscout-api)</sub> | Blockscout API is the REST interface of the open-source block explorer, serving address, transaction, token... | No | Free | &#10003; |
 | **Compute Comparison API**<br><sub>[Docs](https://computecomparison.com/api-docs) &middot; [Test](https://apideposu.com/en/playground?api=compute-comparison-api) &middot; [Detail](https://apideposu.com/en/catalog/compute-comparison-api)</sub> | Free REST API for GPU cloud rental and LLM inference prices. No key is needed for current prices; a free ke... | Optional API key. None needed for current prices. | Free | &#10003; |
 | **Ethplorer API**<br><sub>[Docs](https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API) &middot; [Test](https://apideposu.com/en/playground?api=ethplorer-api) &middot; [Detail](https://apideposu.com/en/catalog/ethplorer-api)</sub> | Ethplorer API serves balance, token list and supply data for Ethereum addresses and ERC-20 tokens over REST. | API Key | Limited | &#10003; |
+| **NodeRings API**<br><sub>[Docs](https://docs.noderings.com/docs) &middot; [Test](https://apideposu.com/en/playground?api=noderings-api) &middot; [Detail](https://apideposu.com/en/catalog/noderings-api)</sub> | Search and compare hosting plans, manage virtual machines, deploy one-click apps and manage GeoDNS records... | Bearer | Sandbox | &#10003; |
 
 ## Developer Tools
 
